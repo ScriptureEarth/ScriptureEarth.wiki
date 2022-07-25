@@ -1,0 +1,3 @@
+Welcome to the ScriptureEarth wiki!
+
+More information are on its way...
